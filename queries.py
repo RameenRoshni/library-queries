@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS books (
     book_id INTEGER PRIMARY KEY,
     title TEXT,
     genre TEXT,
-    price INTEGER,
+    price INTEGER
     stock INTEGER
 )
 """)
